@@ -1,0 +1,7 @@
+
+venv/
+.env
+extracted_texts/
+Lib/
+Scripts/
+Include/
